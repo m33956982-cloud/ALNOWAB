@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071426">
+    <title>سيف محمد عبد الله | فريق النواب</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .student-page {
+            min-height: 100vh;
+            padding: 70px 7%;
+            background:
+                radial-gradient(circle at 85% 10%, #123c65 0, transparent 35%),
+                #071426;
+        }
+
+        .student-container {
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #65d9ff;
+            text-decoration: none;
+            margin-bottom: 35px;
+            font-weight: bold;
+        }
+
+        .student-hero {
+            padding: 45px;
+            border: 1px solid #244665;
+            border-radius: 24px;
+            background: linear-gradient(135deg, #102b47, #091a2e);
+            box-shadow: 0 20px 60px #0005;
+        }
+
+        .student-label {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 30px;
+            background: #123f5b;
+            color: #65d9ff;
+            font-size: 14px;
+        }
+
+        .student-hero h1 {
+            color: #fff;
+            font-size: clamp(30px, 5vw, 46px);
+            margin: 22px 0 12px;
+        }
+
+        .student-hero h2 {
+            color: #65d9ff;
+            font-size: 21px;
+            font-weight: 600;
+        }
+
+        .student-hero p,
+        .content-section p {
+            color: #bdcbd9;
+            line-height: 2.1;
+            margin-top: 20px;
+            font-size: 16px;
+        }
+
+        .content-section {
+            margin-top: 30px;
+            padding: 32px;
+            border-radius: 20px;
+            background: #0d2035;
+            border: 1px solid #1c3a56;
+        }
+
+        .content-section h2 {
+            color: #65d9ff;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .processor-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 18px;
+            margin-top: 24px;
+        }
+
+        .processor-card {
+            padding: 25px;
+            background: #102a43;
+            border: 1px solid #244665;
+            border-radius: 17px;
+        }
+
+        .processor-icon {
+            font-size: 32px;
+        }
+
+        .processor-card h3 {
+            color: #fff;
+            margin: 15px 0;
+        }
+
+        .processor-card p {
+            color: #bdcbd9;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .processor-card .tag {
+            display: inline-block;
+            color: #65d9ff;
+            background: #123f5b;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-top: 15px;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+            margin-top: 22px;
+        }
+
+        .comparison-table {
+            width: 100%;
+            min-width: 570px;
+            border-collapse: collapse;
+            color: #d1dce7;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 16px;
+            border: 1px solid #244665;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .comparison-table th {
+            background: #123f5b;
+            color: #65d9ff;
+        }
+
+        .comparison-table td {
+            background: #102a43;
+        }
+
+        .feature-list {
+            display: grid;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .feature-item {
+            padding: 18px;
+            background: #102a43;
+            border-radius: 13px;
+            border-right: 3px solid #45c8f2;
+            color: #d1dce7;
+            line-height: 1.9;
+        }
+
+        .highlight-section {
+            border-right: 4px solid #45c8f2;
+        }
+
+        .student-footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #8da5bb;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .student-page {
+                padding: 35px 5%;
+            }
+
+            .student-hero,
+            .content-section {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="student-page">
+    <div class="student-container">
+
+        <a href="index.html" class="back-link">
+            ← العودة إلى الصفحة الرئيسية
+        </a>
+
+        <section class="student-hero">
+            <span class="student-label">
+                ALNOWAB RESEARCH TEAM | الطالب الخامس
+            </span>
+
+            <h1>سيف محمد عبد الله</h1>
+
+            <h2>دور GPU وTPU في كفاءة الطاقة</h2>
+
+            <p>
+                يتناول هذا البحث دور وحدات معالجة الرسوميات
+                GPU ووحدات معالجة الموترات TPU في تطوير
+                قدرات الحوسبة، وتسريع العمليات الحسابية
+                والذكاء الاصطناعي، مع دراسة مساهمتها في
+                تحسين كفاءة استخدام الطاقة داخل الخوادم
+                ومراكز البيانات.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>مقدمة</h2>
+
+            <p>
+                لم تعد وحدة المعالجة المركزية CPU وحدها
+                كافية لتنفيذ جميع أنواع العمليات الحاسوبية
+                بأفضل كفاءة. لذلك ظهرت وحدات معالجة متخصصة
+                مثل GPU وTPU، تستطيع تنفيذ أنواع معينة
+                من المهام بكفاءة عالية، خاصة العمليات
+                المتوازية وحسابات الذكاء الاصطناعي.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>أولًا: وحدة معالجة الرسوميات GPU</h2>
+
+            <div class="processor-grid">
+                <div class="processor-card">
+                    <div class="processor-icon">🎮</div>
+                    <h3>ما هي GPU؟</h3>
+                    <p>
+                        وحدة معالجة صممت أساسًا لمعالجة
+                        الرسوميات، وتتميز بقدرتها على تنفيذ
+                        عدد كبير من العمليات المتشابهة
+                        بالتوازي.
+                    </p>
+                    <span class="tag">Parallel Processing</span>
+                </div>
+
+                <div class="processor-card">
+                    <div class="processor-icon">⚡</div>
+                    <h3>استخداماتها</h3>
+                    <p>
+                        تستخدم في الألعاب والتصميم ثلاثي
+                        الأبعاد والمحاكاة العلمية وتدريب
+                        نماذج الذكاء الاصطناعي.
+                    </p>
+                    <span class="tag">Graphics & AI</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>ثانيًا: وحدة معالجة الموترات TPU</h2>
+
+            <div class="processor-grid">
+                <div class="processor-card">
+                    <div class="processor-icon">🧠</div>
+                    <h3>ما هي TPU؟</h3>
+                    <p>
+                        وحدة معالجة متخصصة صممت لتسريع
+                        عمليات تعلم الآلة والذكاء الاصطناعي،
+                        خصوصًا العمليات الحسابية المرتبطة
+                        بالمصفوفات والموترات.
+                    </p>
+                    <span class="tag">Tensor Processing</span>
+                </div>
+
+                <div class="processor-card">
+                    <div class="processor-icon">☁️</div>
+                    <h3>استخداماتها</h3>
+                    <p>
+                        تستخدم في بعض تطبيقات تدريب
+                        وتشغيل نماذج الذكاء الاصطناعي
+                        ومعالجة كميات كبيرة من البيانات.
+                    </p>
+                    <span class="tag">Machine Learning</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>مقارنة بين CPU وGPU وTPU</h2>
+
+            <div class="table-wrap">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>عنصر المقارنة</th>
+                            <th>CPU</th>
+                            <th>GPU</th>
+                            <th>TPU</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>الوظيفة الأساسية</td>
+                            <td>المهام العامة</td>
+                            <td>المعالجة المتوازية</td>
+                            <td>عمليات الذكاء الاصطناعي</td>
+                        </tr>
+
+                        <tr>
+                            <td>طبيعة التصميم</td>
+                            <td>مرن ومتعدد الاستخدامات</td>
+                            <td>عدد كبير من وحدات المعالجة</td>
+                            <td>متخصص في عمليات الموترات</td>
+                        </tr>
+
+                        <tr>
+                            <td>أهم الاستخدامات</td>
+                            <td>تشغيل النظام والبرامج</td>
+                            <td>الرسوميات والمحاكاة</td>
+                            <td>تعلم الآلة</td>
+                        </tr>
+
+                        <tr>
+                            <td>كفاءة الطاقة</td>
+                            <td>تختلف حسب المهمة</td>
+                            <td>مرتفعة في بعض المهام المتوازية</td>
+                            <td>قد تكون مرتفعة في المهام المتخصصة</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p>
+                لا توجد وحدة معالجة هي الأفضل في جميع الحالات؛
+                فالكفاءة تعتمد على طبيعة المهمة وتصميم الوحدة
+                وطريقة تشغيلها.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>كيف تساهم GPU وTPU في كفاءة الطاقة؟</h2>
+
+            <div class="feature-list">
+
+                <div class="feature-item">
+                    <strong>1. تسريع العمليات:</strong>
+                    تنفيذ المهام المناسبة في وقت أقل قد يقلل
+                    الطاقة المستهلكة لإنجاز المهمة.
+                </div>
+
+                <div class="feature-item">
+                    <strong>2. التخصص في المعالجة:</strong>
+                    تصميم وحدات مخصصة لأنواع معينة من الحسابات
+                    قد يحسن الأداء لكل وحدة طاقة.
+                </div>
+
+                <div class="feature-item">
+                    <strong>3. تقليل زمن التشغيل:</strong>
+                    يمكن لبعض المعالجات المتخصصة إنجاز مهام
+                    معينة بسرعة أكبر من المعالجات العامة.
+                </div>
+
+                <div class="feature-item">
+                    <strong>4. تحسين استغلال الخوادم:</strong>
+                    توزيع المهام على وحدات المعالجة المناسبة
+                    يساعد على استخدام موارد الخادم بكفاءة.
+                </div>
+
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>العلاقة بقانون مور والخوادم</h2>
+
+            <p>
+                أدى تطور صناعة أشباه الموصلات وزيادة قدرات
+                المعالجة إلى ظهور وحدات متخصصة أكثر تقدمًا.
+                ومع تزايد الاعتماد على الذكاء الاصطناعي،
+                أصبحت GPU وTPU جزءًا مهمًا من البنية
+                التقنية لبعض مراكز البيانات.
+                ويساعد استخدامها المناسب على تحسين
+                الأداء وكفاءة الطاقة.
+            </p>
+        </section>
+
+        <section class="content-section highlight-section">
+            <h2>النتيجة والاستنتاج</h2>
+
+            <p>
+                تمثل وحدات GPU وTPU تطورًا مهمًا في عالم
+                المعالجة المتخصصة. فهي لا تستبدل CPU
+                في جميع المهام، بل تكمل دورها من خلال
+                تنفيذ أعمال محددة بكفاءة مناسبة.
+                ويعتمد تحسين استهلاك الطاقة على اختيار
+                وحدة المعالجة الملائمة لكل مهمة،
+                وليس على قوة المعالج وحدها.
+            </p>
+        </section>
+
+        <footer class="student-footer">
+            ALNOWAB Research Team © 2026
+        </footer>
+
+    </div>
+</main>
+
+</body>
+</html>
