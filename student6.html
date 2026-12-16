@@ -1,0 +1,556 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071426">
+    <title>ماهر صابر ماهر | فريق النواب</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .student-page {
+            min-height: 100vh;
+            padding: 70px 7%;
+            background:
+                radial-gradient(circle at 85% 10%, #123c65 0, transparent 35%),
+                #071426;
+        }
+
+        .student-container {
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #65d9ff;
+            text-decoration: none;
+            margin-bottom: 35px;
+            font-weight: bold;
+        }
+
+        .student-hero {
+            padding: 45px;
+            border: 1px solid #244665;
+            border-radius: 24px;
+            background: linear-gradient(135deg, #102b47, #091a2e);
+            box-shadow: 0 20px 60px #0005;
+        }
+
+        .student-label {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 30px;
+            background: #123f5b;
+            color: #65d9ff;
+            font-size: 14px;
+        }
+
+        .student-hero h1 {
+            color: #fff;
+            font-size: clamp(30px, 5vw, 46px);
+            margin: 22px 0 12px;
+        }
+
+        .student-hero h2 {
+            color: #65d9ff;
+            font-size: 21px;
+            font-weight: 600;
+        }
+
+        .student-hero p,
+        .content-section p {
+            color: #bdcbd9;
+            line-height: 2.1;
+            margin-top: 20px;
+            font-size: 16px;
+        }
+
+        .content-section {
+            margin-top: 30px;
+            padding: 32px;
+            border-radius: 20px;
+            background: #0d2035;
+            border: 1px solid #1c3a56;
+        }
+
+        .content-section h2 {
+            color: #65d9ff;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 17px;
+            margin-top: 24px;
+        }
+
+        .tech-card {
+            padding: 23px;
+            border-radius: 16px;
+            background: #102a43;
+            border: 1px solid #244665;
+        }
+
+        .tech-card .tech-number {
+            color: #65d9ff;
+            font-weight: bold;
+        }
+
+        .tech-card h3 {
+            color: #fff;
+            margin: 12px 0;
+        }
+
+        .tech-card p {
+            color: #bdcbd9;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .code-box {
+            direction: ltr;
+            text-align: left;
+            background: #06111e;
+            border: 1px solid #244665;
+            border-radius: 14px;
+            padding: 20px;
+            margin-top: 20px;
+            overflow-x: auto;
+        }
+
+        .code-box pre {
+            color: #9be5ff;
+            font-family: monospace;
+            font-size: 14px;
+            line-height: 1.9;
+            white-space: pre;
+        }
+
+        .code-caption {
+            color: #65d9ff;
+            font-size: 14px;
+            font-weight: bold;
+            margin-top: 22px;
+        }
+
+        .logic-list {
+            display: grid;
+            gap: 14px;
+            margin-top: 20px;
+        }
+
+        .logic-item {
+            padding: 18px;
+            background: #102a43;
+            border-radius: 13px;
+            border-right: 3px solid #45c8f2;
+            color: #d1dce7;
+            line-height: 1.9;
+        }
+
+        .logic-item strong {
+            color: #65d9ff;
+        }
+
+        .flow {
+            display: grid;
+            gap: 10px;
+            justify-items: center;
+            margin-top: 25px;
+        }
+
+        .flow-step {
+            width: 100%;
+            max-width: 430px;
+            padding: 16px;
+            text-align: center;
+            border: 1px solid #28618a;
+            border-radius: 12px;
+            background: #102a43;
+            color: #d1dce7;
+        }
+
+        .flow-arrow {
+            color: #65d9ff;
+            font-size: 22px;
+        }
+
+        .highlight-section {
+            border-right: 4px solid #45c8f2;
+        }
+
+        .student-footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #8da5bb;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .student-page {
+                padding: 35px 5%;
+            }
+
+            .student-hero,
+            .content-section {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="student-page">
+    <div class="student-container">
+
+        <a href="index.html" class="back-link">
+            ← العودة إلى الصفحة الرئيسية
+        </a>
+
+        <section class="student-hero">
+            <span class="student-label">
+                ALNOWAB RESEARCH TEAM | الطالب السادس
+            </span>
+
+            <h1>ماهر صابر ماهر</h1>
+
+            <h2>تصميم موقع الويب والأكواد والعمليات المنطقية</h2>
+
+            <p>
+                يشرح هذا الجزء كيفية تصميم موقع فريق النواب،
+                والأدوات البرمجية المستخدمة في بنائه،
+                ودور لغات HTML وCSS وJavaScript في إنشاء
+                صفحات تفاعلية تعرض محتوى البحث بصورة
+                منظمة وسهلة الاستخدام.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>مقدمة عن تصميم الموقع</h2>
+
+            <p>
+                تم إنشاء موقع ALNOWAB ليكون واجهة رقمية
+                لعرض مشروع البحث وأجزائه المختلفة.
+                ويتيح الموقع للزائر التعرف على سؤال البحث
+                ومحاوره وأعضاء الفريق، ثم الانتقال إلى
+                صفحة مستقلة لكل طالب للاطلاع على الجزء
+                الذي تولى دراسته.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>التقنيات المستخدمة في بناء الموقع</h2>
+
+            <div class="tech-grid">
+
+                <div class="tech-card">
+                    <span class="tech-number">01 | HTML</span>
+                    <h3>هيكل الصفحة</h3>
+                    <p>
+                        تستخدم HTML لإنشاء العناصر الأساسية
+                        مثل العناوين والفقرات والروابط
+                        والأقسام والجداول.
+                    </p>
+                </div>
+
+                <div class="tech-card">
+                    <span class="tech-number">02 | CSS</span>
+                    <h3>التصميم والتنسيق</h3>
+                    <p>
+                        تستخدم CSS لتحديد الألوان والخطوط
+                        والمسافات والخلفيات وتنسيق الموقع
+                        ليتناسب مع مختلف الشاشات.
+                    </p>
+                </div>
+
+                <div class="tech-card">
+                    <span class="tech-number">03 | JavaScript</span>
+                    <h3>التفاعل والوظائف</h3>
+                    <p>
+                        تستخدم JavaScript لإضافة التفاعل
+                        وتنفيذ الأوامر البرمجية وعرض بيانات
+                        الطلاب بصورة ديناميكية.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>أولًا: لغة HTML</h2>
+
+            <p>
+                HTML هي لغة ترميز النص التشعبي، وتستخدم
+                لبناء الهيكل الأساسي لصفحات الويب.
+                ومن خلالها يتم تحديد المحتوى الذي يظهر
+                داخل كل صفحة.
+            </p>
+
+            <div class="code-caption">مثال على هيكل صفحة HTML:</div>
+
+            <div class="code-box">
+                <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;ALNOWAB&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;فريق النواب البحثي&lt;/h1&gt;
+    &lt;p&gt;مرحبًا بكم في موقعنا&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+                </pre>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>ثانيًا: لغة CSS</h2>
+
+            <p>
+                CSS هي لغة تنسيق صفحات الويب، وتتحكم
+                في المظهر الخارجي للعناصر، مثل الألوان
+                وحجم الخطوط وطريقة توزيع المحتوى.
+            </p>
+
+            <div class="code-caption">مثال على تنسيق العناوين:</div>
+
+            <div class="code-box">
+                <pre>
+body {
+    background-color: #071426;
+    color: white;
+    font-family: Arial;
+}
+
+h1 {
+    color: #65d9ff;
+    text-align: center;
+}
+                </pre>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>ثالثًا: لغة JavaScript</h2>
+
+            <p>
+                JavaScript تضيف وظائف تفاعلية إلى الموقع،
+                وتسمح بالتعامل مع البيانات وتغيير محتوى
+                الصفحة وفقًا للأوامر البرمجية.
+            </p>
+
+            <div class="code-caption">مثال على إنشاء قائمة طلاب:</div>
+
+            <div class="code-box">
+                <pre>
+const students = [
+    "حمدي محمد حمدي",
+    "عمر أحمد عامر",
+    "إياد راضي علي",
+    "زياد محمد سيد",
+    "سيف محمد عبد الله",
+    "ماهر صابر ماهر"
+];
+
+students.forEach(function(name) {
+    console.log(name);
+});
+                </pre>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>أهم العمليات المنطقية المستخدمة</h2>
+
+            <div class="logic-list">
+
+                <div class="logic-item">
+                    <strong>1. عملية AND (&&)</strong>
+                    <p>
+                        تتحقق من صحة شرطين أو أكثر في الوقت
+                        نفسه، ولا تكون النتيجة صحيحة إلا
+                        إذا كانت جميع الشروط صحيحة.
+                    </p>
+                </div>
+
+                <div class="logic-item">
+                    <strong>2. عملية OR (||)</strong>
+                    <p>
+                        تكون النتيجة صحيحة إذا تحقق شرط
+                        واحد على الأقل من الشروط المحددة.
+                    </p>
+                </div>
+
+                <div class="logic-item">
+                    <strong>3. عملية NOT (!)</strong>
+                    <p>
+                        تعكس القيمة المنطقية؛ فتحول
+                        true إلى false والعكس.
+                    </p>
+                </div>
+
+                <div class="logic-item">
+                    <strong>4. جملة IF</strong>
+                    <p>
+                        تستخدم لاتخاذ قرار وتنفيذ أمر معين
+                        عندما يتحقق شرط محدد.
+                    </p>
+                </div>
+
+                <div class="logic-item">
+                    <strong>5. الحلقة FOR</strong>
+                    <p>
+                        تستخدم لتكرار تنفيذ مجموعة من
+                        التعليمات، مثل المرور على أسماء
+                        الطلاب وعرضها.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="code-caption">مثال على IF و AND:</div>
+
+            <div class="code-box">
+                <pre>
+let isStudent = true;
+let hasAccess = true;
+
+if (isStudent && hasAccess) {
+    console.log("Access granted");
+} else {
+    console.log("Access denied");
+}
+                </pre>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>كيف يعمل الموقع؟</h2>
+
+            <p>
+                يعتمد الموقع على مجموعة من الملفات
+                التي تعمل معًا لتقديم المحتوى للزائر.
+            </p>
+
+            <div class="flow">
+
+                <div class="flow-step">
+                    <strong>index.html</strong>
+                    <br>
+                    الصفحة الرئيسية للمشروع
+                </div>
+
+                <div class="flow-arrow">↓</div>
+
+                <div class="flow-step">
+                    <strong>style.css</strong>
+                    <br>
+                    تنسيق الألوان والتصميم
+                </div>
+
+                <div class="flow-arrow">↓</div>
+
+                <div class="flow-step">
+                    <strong>script.js</strong>
+                    <br>
+                    تشغيل الوظائف والتفاعل
+                </div>
+
+                <div class="flow-arrow">↓</div>
+
+                <div class="flow-step">
+                    <strong>صفحات الطلاب</strong>
+                    <br>
+                    عرض الأبحاث بصورة مستقلة
+                </div>
+
+                <div class="flow-arrow">↓</div>
+
+                <div class="flow-step">
+                    <strong>GitHub Pages</strong>
+                    <br>
+                    نشر الموقع وإتاحته عبر الإنترنت
+                </div>
+
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>خطوات تصميم الموقع</h2>
+
+            <div class="logic-list">
+
+                <div class="logic-item">
+                    <strong>المرحلة الأولى: التخطيط</strong>
+                    <p>
+                        تحديد هدف الموقع وتقسيم المحتوى
+                        إلى صفحات وأقسام.
+                    </p>
+                </div>
+
+                <div class="logic-item">
+                    <strong>المرحلة الثانية: البرمجة</strong>
+                    <p>
+                        كتابة أكواد HTML لبناء الصفحات
+                        وتحديد محتواها.
+                    </p>
+                </div>
+
+                <div class="logic-item">
+                    <strong>المرحلة الثالثة: التصميم</strong>
+                    <p>
+                        استخدام CSS لإنشاء هوية بصرية
+                        موحدة ومتوافقة مع الهواتف.
+                    </p>
+                </div>
+
+                <div class="logic-item">
+                    <strong>المرحلة الرابعة: التفاعل</strong>
+                    <p>
+                        استخدام JavaScript لتنظيم البيانات
+                        وإضافة الوظائف المناسبة.
+                    </p>
+                </div>
+
+                <div class="logic-item">
+                    <strong>المرحلة الخامسة: النشر</strong>
+                    <p>
+                        رفع الملفات إلى GitHub ونشر الموقع
+                        باستخدام GitHub Pages.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="content-section highlight-section">
+            <h2>النتيجة والاستنتاج</h2>
+
+            <p>
+                يوضح هذا الجزء أن تصميم موقع ويب متكامل
+                يحتاج إلى تعاون عدة تقنيات برمجية.
+                حيث تتولى HTML بناء الهيكل، وتعمل CSS
+                على تحسين المظهر، بينما تضيف JavaScript
+                الوظائف والتفاعل.
+                ومن خلال الجمع بين هذه التقنيات تم إنشاء
+                موقع ALNOWAB لعرض البحث وأعمال الطلاب
+                بصورة رقمية منظمة.
+            </p>
+        </section>
+
+        <footer class="student-footer">
+            ALNOWAB Research Team © 2026
+        </footer>
+
+    </div>
+</main>
+
+</body>
+</html>
