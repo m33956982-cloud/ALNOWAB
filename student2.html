@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071426">
+    <title>عمر أحمد عامر | فريق النواب</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .student-page {
+            min-height: 100vh;
+            padding: 70px 7%;
+            background:
+                radial-gradient(circle at 10% 15%, #123c65 0, transparent 35%),
+                #071426;
+        }
+
+        .student-container {
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #65d9ff;
+            text-decoration: none;
+            margin-bottom: 35px;
+            font-weight: bold;
+        }
+
+        .student-hero {
+            padding: 45px;
+            border: 1px solid #244665;
+            border-radius: 24px;
+            background: linear-gradient(135deg, #102b47, #091a2e);
+            box-shadow: 0 20px 60px #0005;
+        }
+
+        .student-label {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 30px;
+            background: #123f5b;
+            color: #65d9ff;
+            font-size: 14px;
+        }
+
+        .student-hero h1 {
+            color: #fff;
+            font-size: clamp(30px, 5vw, 46px);
+            margin: 22px 0 12px;
+        }
+
+        .student-hero h2 {
+            color: #65d9ff;
+            font-size: 21px;
+            font-weight: 600;
+        }
+
+        .student-hero p,
+        .content-section p {
+            color: #bdcbd9;
+            line-height: 2.1;
+            margin-top: 20px;
+            font-size: 16px;
+        }
+
+        .content-section {
+            margin-top: 30px;
+            padding: 32px;
+            border-radius: 20px;
+            background: #0d2035;
+            border: 1px solid #1c3a56;
+        }
+
+        .content-section h2 {
+            color: #65d9ff;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .concept-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 17px;
+            margin-top: 24px;
+        }
+
+        .concept-card {
+            padding: 23px;
+            border-radius: 16px;
+            background: #102a43;
+            border: 1px solid #244665;
+        }
+
+        .concept-card .number {
+            color: #65d9ff;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .concept-card h3 {
+            color: #fff;
+            margin: 12px 0;
+        }
+
+        .concept-card p {
+            color: #bdcbd9;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .formula-box {
+            direction: ltr;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+            background: #102a43;
+            border: 1px solid #28618a;
+            border-radius: 15px;
+            color: #65d9ff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .highlight-section {
+            border-right: 4px solid #45c8f2;
+        }
+
+        .student-footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #8da5bb;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .student-page {
+                padding: 35px 5%;
+            }
+
+            .student-hero,
+            .content-section {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="student-page">
+    <div class="student-container">
+
+        <a href="index.html" class="back-link">
+            ← العودة إلى الصفحة الرئيسية
+        </a>
+
+        <section class="student-hero">
+            <span class="student-label">
+                ALNOWAB RESEARCH TEAM | الطالب الثاني
+            </span>
+
+            <h1>عمر أحمد عامر</h1>
+
+            <h2>التحديات الفيزيائية واستهلاك الطاقة</h2>
+
+            <p>
+                يدرس هذا الجزء التحديات الفيزيائية التي تواجه
+                تطور المعالجات الحديثة، مع التركيز على العلاقة
+                بين تصغير حجم الترانزستورات، وارتفاع كثافة
+                المكونات الإلكترونية، واستهلاك الطاقة داخل
+                المعالجات والخوادم.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>مقدمة</h2>
+
+            <p>
+                أدى التطور المستمر في صناعة المعالجات إلى زيادة
+                قدرتها على تنفيذ العمليات الحسابية ومعالجة
+                البيانات. لكن هذا التطور لم يكن بلا تحديات؛
+                فكلما أصبحت المكونات الإلكترونية أصغر وأكثر
+                تقاربًا، ظهرت صعوبات في التحكم في الحرارة
+                وتسرب التيار الكهربائي وكفاءة استهلاك الطاقة.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>أهم التحديات الفيزيائية</h2>
+
+            <div class="concept-grid">
+
+                <div class="concept-card">
+                    <span class="number">01 | التحدي الحراري</span>
+                    <h3>ارتفاع درجة الحرارة</h3>
+                    <p>
+                        تنتج المعالجات حرارة أثناء تنفيذ العمليات،
+                        وقد يؤدي ارتفاعها إلى تقليل الأداء
+                        والحاجة إلى أنظمة تبريد فعالة.
+                    </p>
+                </div>
+
+                <div class="concept-card">
+                    <span class="number">02 | التحدي الإلكتروني</span>
+                    <h3>تسرب التيار</h3>
+                    <p>
+                        مع تصغير الترانزستورات تظهر تأثيرات
+                        فيزيائية تجعل التحكم في التيار أكثر
+                        صعوبة، وقد تزيد الطاقة المهدرة.
+                    </p>
+                </div>
+
+                <div class="concept-card">
+                    <span class="number">03 | التحدي الهندسي</span>
+                    <h3>صعوبة التصنيع</h3>
+                    <p>
+                        يتطلب تصنيع المكونات الدقيقة تقنيات
+                        متقدمة للغاية، مع ضرورة الحفاظ على
+                        الدقة والجودة أثناء الإنتاج.
+                    </p>
+                </div>
+
+                <div class="concept-card">
+                    <span class="number">04 | تحدي الطاقة</span>
+                    <h3>استهلاك الكهرباء</h3>
+                    <p>
+                        تحتاج مراكز البيانات إلى الطاقة لتشغيل
+                        الخوادم وتبريدها، مما يجعل تحسين كفاءة
+                        الطاقة هدفًا أساسيًا.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>العلاقة بين الطاقة وأداء المعالج</h2>
+
+            <p>
+                تتأثر الطاقة الديناميكية التي يستهلكها المعالج
+                بعدة عوامل، من أهمها سعة المكونات الكهربائية،
+                وجهد التشغيل، وتردد الساعة.
+                ويمكن التعبير عن القدرة الديناميكية بصورة
+                تقريبية بالعلاقة التالية:
+            </p>
+
+            <div class="formula-box">
+                P ≈ α × C × V² × f
+            </div>
+
+            <p>
+                حيث تمثل α معدل نشاط التبديل، وC السعة
+                الكهربائية، وV جهد التشغيل، وf تردد الساعة.
+                وتوضح العلاقة أهمية خفض جهد التشغيل وتحسين
+                تصميم الدوائر في تقليل استهلاك الطاقة.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>قانون مور والتحديات الفيزيائية</h2>
+
+            <p>
+                يرتبط قانون مور بزيادة عدد الترانزستورات
+                التي يمكن وضعها على الشريحة الإلكترونية
+                بمرور الوقت. وقد ساعد ذلك على زيادة قدرات
+                المعالجة، لكن استمرار التصغير أصبح أكثر
+                تعقيدًا بسبب التأثيرات الفيزيائية والحرارية
+                وصعوبة التحكم في استهلاك الطاقة.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>كيف يمكن تحسين كفاءة الطاقة؟</h2>
+
+            <div class="concept-grid">
+
+                <div class="concept-card">
+                    <h3>تصميم معالجات أكثر كفاءة</h3>
+                    <p>
+                        تطوير معماريات تقلل الطاقة المطلوبة
+                        لتنفيذ المهام المختلفة.
+                    </p>
+                </div>
+
+                <div class="concept-card">
+                    <h3>إدارة الطاقة</h3>
+                    <p>
+                        ضبط التردد والجهد وفقًا لحجم العمل
+                        المطلوب من المعالج.
+                    </p>
+                </div>
+
+                <div class="concept-card">
+                    <h3>تحسين التبريد</h3>
+                    <p>
+                        استخدام أنظمة تبريد مناسبة للحد من
+                        الحرارة وتحسين استقرار الخوادم.
+                    </p>
+                </div>
+
+                <div class="concept-card">
+                    <h3>تطوير مراكز البيانات</h3>
+                    <p>
+                        تحسين كفاءة تشغيل الخوادم والتبريد
+                        وإدارة الطاقة داخل مراكز البيانات.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="content-section highlight-section">
+            <h2>النتيجة والاستنتاج</h2>
+
+            <p>
+                يتضح أن تصغير حجم المعالجات لا يعني بالضرورة
+                انخفاض استهلاك الطاقة في جميع الحالات؛ إذ
+                يعتمد ذلك على تصميم المعالج وجهد تشغيله
+                وطبيعة المهام التي ينفذها.
+                لذلك فإن الوصول إلى خوادم أكثر كفاءة يحتاج
+                إلى الجمع بين تطوير المعالجات وتحسين أنظمة
+                التبريد وإدارة الطاقة.
+            </p>
+        </section>
+
+        <footer class="student-footer">
+            ALNOWAB Research Team © 2026
+        </footer>
+
+    </div>
+</main>
+
+</body>
+</html>
